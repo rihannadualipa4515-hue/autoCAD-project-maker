@@ -1,0 +1,24 @@
+# ── Core pipeline ──────────────────────────────────────────────────────────
+ezdxf>=1.1.0                # DXF read/write + drawing add-on for previews
+opencv-python>=4.8.0        # image processing, Hough/LSD, morphology
+numpy>=1.24                 # array maths
+scikit-image>=0.21          # skeletonization
+Pillow>=10.0                # image loading for the preview
+matplotlib>=3.7             # DXF -> PNG rendering
+
+# ── OCR ────────────────────────────────────────────────────────────────────
+pytesseract>=0.3.10         # Tesseract wrapper (needs the tesseract binary)
+# easyocr>=1.7.0            # optional, heavier (pulls in torch); better accuracy
+
+# ── PDF input ──────────────────────────────────────────────────────────────
+PyMuPDF>=1.23               # rasterise PDF pages
+# pdf2image>=1.16           # alternative PDF backend (needs poppler)
+
+# ── GUI ────────────────────────────────────────────────────────────────────
+streamlit>=1.30
+
+# ── Optional: vision-LLM room labelling ────────────────────────────────────
+# anthropic>=0.25
+
+# ── Development ────────────────────────────────────────────────────────────
+pytest>=7.4
